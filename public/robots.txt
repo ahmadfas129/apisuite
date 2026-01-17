@@ -1,0 +1,10 @@
+User-agent: *
+Allow: /
+
+# Disallow admin and dashboard routes
+Disallow: /admin/
+Disallow: /dashboard/
+Disallow: /api/
+
+# Sitemaps
+Sitemap: https://apisuite.org/sitemap.xml

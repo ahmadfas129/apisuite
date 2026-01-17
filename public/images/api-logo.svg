@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500">
+  <circle cx="250" cy="250" r="250" fill="#2B0B5A"/>
+  <path d="M400 250c0 55.2-44.8 100-100 100-55.2 0-100-44.8-100-100s44.8-100 100-100c55.2 0 100 44.8 100 100z" fill="none" stroke="#00E0FF" stroke-width="8"/>
+  <path d="M350 250c0 27.6-22.4 50-50 50s-50-22.4-50-50 22.4-50 50-50 50 22.4 50 50z" fill="none" stroke="#00E0FF" stroke-width="8"/>
+  <path d="M300 200v-30h30v-20h20v-20h20v-20h20" fill="none" stroke="#00E0FF" stroke-width="6"/>
+  <path d="M320 200v-20h20v-20h20v-20h20" fill="none" stroke="#00E0FF" stroke-width="6"/>
+  <path d="M340 200v-10h20v-20h20" fill="none" stroke="#00E0FF" stroke-width="6"/>
+  <path d="M200 250c0 55.2-44.8 100-100 100" fill="none" stroke="#00E0FF" stroke-width="8"/>
+  <path d="M100 350h200c55.2 0 100-44.8 100-100" fill="none" stroke="#00E0FF" stroke-width="8"/>
+  <path d="M100 350v-20h-20v-20h-20" fill="none" stroke="#00E0FF" stroke-width="6"/>
+  <path d="M100 350v-30h-30v-20h-20" fill="none" stroke="#00E0FF" stroke-width="6"/>
+  <path d="M100 350v-40h-40v-20h-20" fill="none" stroke="#00E0FF" stroke-width="6"/>
+  <circle cx="60" cy="310" r="10" fill="#00E0FF"/>
+  <circle cx="40" cy="290" r="10" fill="#00E0FF"/>
+  <circle cx="20" cy="270" r="10" fill="#00E0FF"/>
+  <circle cx="380" cy="110" r="10" fill="#00E0FF"/>
+  <circle cx="360" cy="130" r="10" fill="#00E0FF"/>
+  <circle cx="340" cy="150" r="10" fill="#00E0FF"/>
+  <circle cx="320" cy="170" r="10" fill="#00E0FF"/>
+  <circle cx="300" cy="190" r="10" fill="#00E0FF"/>
+  <path d="M300 300l40 30h-30l15 20h-50l15-20h-30z" fill="none" stroke="#00E0FF" stroke-width="8"/>
+  <path d="M320 320h50v30h-50z" fill="none" stroke="#00E0FF" stroke-width="8"/>
+  <path d="M320 320v30" fill="none" stroke="#00E0FF" stroke-width="8"/>
+</svg>
