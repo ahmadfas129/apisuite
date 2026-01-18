@@ -6,6 +6,7 @@ import { ThemeProvider } from '@/components/theme-provider';
 const inter = Inter({ subsets: ['latin'] });
 
 export const metadata: Metadata = {
+  metadataBase: new URL('https://apisuite.org'),
   title: 'APISuite - Modern API Marketplace',
   description: 'Discover, test, and connect to thousands of APIs. The ultimate API marketplace for developers and providers.',
   keywords: ['API', 'marketplace', 'developers', 'API testing', 'API documentation', 'API management'],

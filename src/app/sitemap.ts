@@ -2,6 +2,9 @@ import { MetadataRoute } from 'next';
 import { prisma } from '@/lib/prisma';
 import { generateApiSitemapEntries, generateCategorySitemapEntries } from '@/lib/seo';
 
+// Mark this route as dynamic since it queries the database
+export const dynamic = 'force-dynamic';
+
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   // Base URLs
   const baseUrl = process.env.NEXT_PUBLIC_APP_URL || 'https://apisuite.org';

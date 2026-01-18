@@ -9,6 +9,9 @@ import {
 } from '@/lib/analytics';
 import { prisma } from '@/lib/prisma';
 
+// Mark this route as dynamic since it depends on session and headers
+export const dynamic = 'force-dynamic';
+
 // Schema for analytics request
 const analyticsRequestSchema = z.object({
   type: z.enum(['api', 'user', 'platform']),

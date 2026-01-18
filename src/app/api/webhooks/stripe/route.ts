@@ -3,6 +3,9 @@ import { Stripe } from 'stripe';
 import { headers } from 'next/headers';
 import { handleStripeWebhook } from '@/lib/stripe';
 
+// Mark this route as dynamic since it uses headers
+export const dynamic = 'force-dynamic';
+
 // Initialize Stripe with the secret key
 const stripe = new Stripe(process.env.STRIPE_SECRET_KEY || '', {
   apiVersion: '2023-10-16',
